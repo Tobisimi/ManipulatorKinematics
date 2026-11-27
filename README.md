@@ -21,6 +21,9 @@ A two-stage robotics kinematics and simulation suite built from first principles
 
 ![ROS 2 rqt_graph and RViz2 Simulation](manipulator_ros2/media/sim_rqt_rviz.png)
 
-[Watch the live ROS 2 RViz2 simulation demo](manipulator_ros2/media/sim_demo.mp4)
+Watch the live ROS 2 RViz2 simulation demo here:
+
+https://github.com/user-attachments/assets/a35852b3-abaf-4919-bf79-1c3fd7afa6df
+
 
 See [`manipulator_ros2/README.md`](manipulator_ros2/README.md) for full build instructions, node architecture, and live `/target_point` ROS 2 topic commands.
