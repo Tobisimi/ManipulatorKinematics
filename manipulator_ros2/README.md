@@ -1,10 +1,15 @@
 # manipulator_ros2
 
-A ROS 2 Jazzy C++ simulation and 3D digital twin for a 2-DOF planar robotic manipulator (L1 = 0.30 m, L2 = 0.25 m).
+A ROS 2 Jazzy C++ simulation and 3D digital twin for a 2-DOF planar robotic manipulator ($L_1 = 0.30\text{ m}$, $L_2 = 0.25\text{ m}$).
+
+![ROS 2 rqt_graph and RViz2 Simulation](media/sim_rqt_rviz.png)
+
+[Watch the live RViz2 simulation demo (MP4)](media/sim_demo.mp4)
 
 ## Architecture
+
 - **URDF Model (`urdf/two_link_arm.urdf`)**: Defines `base_link`, `shoulder_joint`, `link_1`, `elbow_joint`, `link_2`, and `end_effector`.
-- **C++ Kinematics Node (`src/kinematics_node.cpp`)**: 50 Hz `rclcpp` node solving closed-form 2-link analytical IK and FK verification with workspace clamping (0.055 m to 0.545 m).
+- **C++ Kinematics Node (`src/kinematics_node.cpp`)**: 50 Hz `rclcpp` node solving closed-form 2-link analytical IK and FK verification with workspace clamping ($0.055\text{ m} \le r \le 0.545\text{ m}$).
 - **RViz2 Visualization (`launch/sim.launch.py`)**: Launches `robot_state_publisher`, `kinematics_node`, and `rviz2` with `/end_effector_trail` and `/target_marker`.
 
 ## Build and Run
@@ -16,7 +21,7 @@ A ROS 2 Jazzy C++ simulation and 3D digital twin for a 2-DOF planar robotic mani
 
 ## Live Target Commands
 
-Move to a target (x, y) coordinate in meters:
+Move to a target $(x, y)$ coordinate in meters:
 
     ros2 topic pub --once /target_point geometry_msgs/msg/Point "{x: 0.20, y: 0.35, z: 0.0}"
 
