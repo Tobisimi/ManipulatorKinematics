@@ -4,7 +4,10 @@ A ROS 2 Jazzy C++ simulation and 3D digital twin for a 2-DOF planar robotic mani
 
 ![ROS 2 rqt_graph and RViz2 Simulation](media/sim_rqt_rviz.png)
 
-[Watch the live RViz2 simulation demo (MP4)](media/sim_demo.mp4)
+Watch the live ROS 2 RViz2 simulation demo here:
+
+https://github.com/user-attachments/assets/a35852b3-abaf-4919-bf79-1c3fd7afa6df
+
 
 ## Architecture
 
