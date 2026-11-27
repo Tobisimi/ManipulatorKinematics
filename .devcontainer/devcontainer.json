@@ -1,0 +1,18 @@
+{
+  "name": "ROS 2 Jazzy Manipulator Digital Twin",
+  "image": "osrf/ros:jazzy-desktop",
+  "features": {
+    "ghcr.io/devcontainers/features/desktop-lite:1": {}
+  },
+  "containerEnv": {
+    "DISPLAY": ":1"
+  },
+  "forwardPorts": [6080],
+  "portsAttributes": {
+    "6080": {
+      "label": "ROS 2 Desktop (RViz2)",
+      "onAutoForward": "notify"
+    }
+  },
+  "postCreateCommand": "bash -c 'apt-get update && apt-get install -y ros-jazzy-joint-state-publisher ros-jazzy-rqt-graph && mkdir -p ~/ros2_ws/src && cp -r /workspaces/ManipulatorKinematics/manipulator_ros2 ~/ros2_ws/src/ && cd ~/ros2_ws && source /opt/ros/jazzy/setup.bash && colcon build --packages-select manipulator_ros2 && echo \"source /opt/ros/jazzy/setup.bash\" >> ~/.bashrc && echo \"source ~/ros2_ws/install/setup.bash\" >> ~/.bashrc'"
+}
